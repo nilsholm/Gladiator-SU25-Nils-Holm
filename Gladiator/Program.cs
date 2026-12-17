@@ -369,6 +369,7 @@ internal class Program
                                         Console.WriteLine("Incorrect input, please try again");
                                         continue;
                                 }
+                                enemies.Enqueue(target);
                             }
                         }
 
